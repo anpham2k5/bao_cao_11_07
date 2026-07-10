@@ -262,7 +262,7 @@ Thời gian lấy 1 mẫu tụ 4 là : 308us
 => Tổng thời gian khi đo mỗi tụ 100 mẫu là : 122941us
 ```
 
-#### Với miếng xốp rửa bát:
+#### Với miếng xốp rửa bát: độ dày 8mm
 -Phần cứng cảm biến:
 <p align="center">
   <img src="image/mut1.jpg" width="20%">
@@ -289,7 +289,7 @@ Thời gian lấy 1 mẫu tụ 4 là : 308us
     3.03        4.62        3.20        4.24
     1.99        4.60        3.82        3.83
 ```
-#### Với miếng xốp gói hàng:
+#### Với miếng xốp gói hàng: độ dày 5mm
 - Phần cứng cảm biến:
 <p align="center">
   <img src="image/xop1.jpg" width="30%">
@@ -325,7 +325,7 @@ Thời gian lấy 1 mẫu tụ 4 là : 308us
    -1.99        2.25        5.72        5.78
 
 ```
-#### Với băng dính xốp
+#### Với băng dính xốp: độ dày 2mm
 - Phần cứng cảm biến:
 <p align="center">
   <img src="image/bang1.jpg" width="30%">
